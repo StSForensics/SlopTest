@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>O4M SlopTest 3.5: Case File Audit</title>
+<title>O4M SlopTest 3.6: Case File Audit</title>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Six free tests for checking a piece of writing for argument, filler, story, facts and creativity. Run them in your own AI tool. Nothing you paste is sent to us.">
@@ -324,13 +324,13 @@ details.std textarea{width:100%;box-sizing:border-box}
 
 <header>
   <span class="tab"><span class="dot"></span>O4M · Field Tools</span>
-  <h1>SlopTest <em>v3.5</em></h1>
-  <p class="dek">Paste a piece of writing below, press one button, and this page builds the prompt for you. Send it to the AI tool you already use. It checks the writing for real argument, filler, story, facts that hold up, and whether any of it is creative. Works on your own writing or someone else's, if you are allowed to share it: a model can take in whatever you paste, so keep confidential material out.</p>
+  <h1>SlopTest <em>v3.6</em></h1>
+  <p class="dek">Paste a piece of writing below, press one button, and this page builds the prompt for you. Send it to the AI tool you already use. It checks the writing for real argument, filler, story, facts that hold up, and whether any of it is creative. It is not an AI detector: it judges the writing, not who or what typed it. Works on your own writing or someone else's, if you are allowed to share it: a model can take in whatever you paste, so keep confidential material out.</p>
   <div class="meta-row">
     <span><b>Cost</b>£0 · runs on your own AI account</span>
     <span><b>Data</b>the page sends nothing; you choose where it goes</span>
     <span><b>Best for</b>essays, posts, reports, AI-drafted copy</span>
-    <span><b>Version</b>3.5 beta · 20 Nov 2026</span>
+    <span><b>Version</b>3.6 beta · 26 Dec 2026</span>
   </div>
 </header>
 
@@ -402,7 +402,7 @@ Output as a sparse, bulleted blueprint. No commentary, no praise, no summary par
     <pre id="p2">Judge hostile but fair, applying the rules below literally. Work only from what is pasted below: the Exhibit A blueprint, the original text and, if you ran them, the Exhibit D comparison, the Exhibit E results and the Exhibit C results. For each axis give the score (0-2), then quote the sentence from the text that earned it, and also quote the one sentence that argues most against that score. No quote, no score above 0.
 
 1. Originality (0 = derivative, 1 = good mix of known ideas, 2 = a genuinely new variable or analogy). Name the closest prior work you know or can find, with a link. If you name none, or cannot say what you searched, the maximum is 1. If the Exhibit D comparison is pasted and the piece's turn is one a default draft would have found, the maximum is also 1.
-2. Slop (0 = AI fluff or filler, 1 = clean and dry, 2 = nothing wasted, every sentence removable only at a cost).
+2. Slop (0 = fluff or filler, whoever wrote it, 1 = clean and dry, 2 = nothing wasted, every sentence removable only at a cost).
 3. Narrative (0 = SEO-pattern writing, 1 = whitepaper-competent, 2 = a reader would want the next sentence). You are an AI judging pull, so say how confident you are and treat the human test (Exhibit F) as the real check.
 4. Fact-Accuracy (0 = a claim is false, fabricated or misreported, 1 = plausible but unchecked, 2 = every flagged claim VERIFIED in Exhibit C). The maximum is 1 unless the Exhibit C results are pasted below.
 
@@ -541,7 +541,7 @@ My proposed bar, untested: at least two of three retell the turn, none stop befo
       <a class="sub-btn" href="http://Lens.O4m.ai" target="_blank" rel="noopener">O4M Lens →</a>
       <a class="sub-btn" href="http://AI.o4m.ai" target="_blank" rel="noopener">AI Blog (LinkedIn) →</a>
     </div>
-    <p class="fine">O4M SlopTest is a free methodology, not a hosted product. No account and no tracking code on this page. Changes in 3.5 (20 November 2026): the zero-ingestion line is now worded as a non-binding request; invisible characters are stripped from pasted text; Open buttons switch off when the text contains an email, phone number or a marker such as NDA; a note warns against running other people's writing in a chat with sensitive history. Changes in 3.4 (20 November 2026): the page now counts words, sentences, em dashes and numbers in code and passes those figures to the prompt, so the AI does not have to count; Exhibit C and the Quick check now ask for the exact address opened, whether the full text or only a snippet was read, and a copied passage as proof; each score now also asks for the sentence that argues against it; Exhibit B no longer opens with a role-play line; a note says to use Copy, not Open, for confidential drafts. Changes in 3.3 (18 November 2026): paste your text on the page and it builds each prompt for you, with a one-prompt Quick check, a guided Full audit, and Copy and Open buttons; pasted text is fenced so instructions inside it are flagged, not followed. Changes in 3.2 (18 November 2026): the Zheng et al. (2023) claim is replaced with a source that supports it, and the Shaib et al. entry now gives its year and what was tested; a run order is added and Exhibit E results now reach the judge; fonts no longer load from Google; Terms of use added.</p>
+    <p class="fine">O4M SlopTest is a free methodology, not a hosted product. No account and no tracking code on this page. Changes in 3.6 (26 December 2026): the page now says it is not an AI detector, and the Slop score judges filler whoever wrote it; sentence counts no longer split on version numbers or web addresses; dates and paper numbers no longer switch off the Open buttons. Changes in 3.5 (20 November 2026): the zero-ingestion line is now worded as a non-binding request; invisible characters are stripped from pasted text; Open buttons switch off when the text contains an email, phone number or a marker such as NDA; a note warns against running other people's writing in a chat with sensitive history. Changes in 3.4 (20 November 2026): the page now counts words, sentences, em dashes and numbers in code and passes those figures to the prompt, so the AI does not have to count; Exhibit C and the Quick check now ask for the exact address opened, whether the full text or only a snippet was read, and a copied passage as proof; each score now also asks for the sentence that argues against it; Exhibit B no longer opens with a role-play line; a note says to use Copy, not Open, for confidential drafts. Changes in 3.3 (18 November 2026): paste your text on the page and it builds each prompt for you, with a one-prompt Quick check, a guided Full audit, and Copy and Open buttons; pasted text is fenced so instructions inside it are flagged, not followed. Changes in 3.2 (18 November 2026): the Zheng et al. (2023) claim is replaced with a source that supports it, and the Shaib et al. entry now gives its year and what was tested; a run order is added and Exhibit E results now reach the judge; fonts no longer load from Google; Terms of use added.</p>
   </footer>
 
 </div>
@@ -607,7 +607,7 @@ My proposed bar, untested: at least two of three retell the turn, none stop befo
   }
   function withStd(p){ var s = std(); return s ? p + '\n\n' + s : p; }
 function counts(t){
-    var w = nwords(t), sen = (t.match(/[^.!?\n]+(?:[.!?]+|$)/g) || []).filter(function(x){ return /\S/.test(x); }).length;
+    var w = nwords(t), sen = t.split(/[.!?]+(?=[\s)\x22'\u2019\u201d]|$)|\n+/).filter(function(x){ return /\S/.test(x); }).length;
     var dash = (t.match(/\u2014/g) || []).length;
     var nums = (t.match(/\d[\d,.]*%?/g) || []).length;
     var ant = (t.match(/\bnot (?:just |only |merely |simply )?[^.;!?]{1,60}?[,;:]?\s*(?:but|it\u2019s|it's|it is)\b/gi) || []).length;
@@ -639,7 +639,7 @@ function counts(t){
     L.push('');
     L.push('3. CRAFT CHECKS. Mark each PASS or FAIL with a quote. (a) Turn: is the turn a surprising reversal or fact, and not just a topic or a moral? (b) Swap: replace the central example with another from the same field; list the sentences that would survive unchanged; if most do, FAIL. (c) Specificity: count the concrete details that carry the argument (numbers, names, dates, places, quotes) per 100 words; PASS needs at least 2. (d) Cut: name the three sentences you would delete first and what is lost; if nothing is lost, FAIL. (e) Default voice: quote any rule-of-three padding, stock AI vocabulary, stacked transitions, hedge-stacking, recap paragraph, or more than one "not X, it\'s Y" construction; PASS if at most one stock construction is found. (f) Ending: does it end on a concrete line, or on a moral or summary?');
     L.push('');
-    L.push('4. SCORES. Give each a score of 0 to 2, quote the sentence that earned it, and quote the one sentence that argues most against that score. No quote, no score above 0. Originality: 0 derivative, 1 a good mix of known ideas, 2 a genuinely new variable or analogy; name the closest prior work you know or can find, with a link; if you name none the maximum is 1; the maximum is 1 in any case, because no default-draft comparison was run. Slop: 0 AI fluff or filler, 1 clean and dry, 2 nothing wasted. Narrative: 0 SEO-pattern writing, 1 whitepaper-competent, 2 a reader would want the next sentence; say how confident you are, because you are an AI judging pull. Fact-Accuracy: 0 a claim is false, fabricated or misreported, 1 plausible but unchecked, 2 every flagged claim verified from the full source; the maximum is 1 unless step 2 verified every flagged claim.');
+    L.push('4. SCORES. Give each a score of 0 to 2, quote the sentence that earned it, and quote the one sentence that argues most against that score. No quote, no score above 0. Originality: 0 derivative, 1 a good mix of known ideas, 2 a genuinely new variable or analogy; name the closest prior work you know or can find, with a link; if you name none the maximum is 1; the maximum is 1 in any case, because no default-draft comparison was run. Slop: 0 fluff or filler, whoever wrote it, 1 clean and dry, 2 nothing wasted. Narrative: 0 SEO-pattern writing, 1 whitepaper-competent, 2 a reader would want the next sentence; say how confident you are, because you are an AI judging pull. Fact-Accuracy: 0 a claim is false, fabricated or misreported, 1 plausible but unchecked, 2 every flagged claim verified from the full source; the maximum is 1 unless step 2 verified every flagged claim.');
     L.push('');
     L.push('5. FACT GATE. Any Fact-Accuracy 0, or any claim marked CONTRADICTED, MISREPORTED or OVERSTATED, means FAILS FACT GATE whatever the other scores.');
     L.push('');
@@ -812,7 +812,7 @@ function counts(t){
     var HID = /[\u200B-\u200F\u202A-\u202E\u2060-\u2064\uFEFF]|\uDB40[\uDC00-\uDC7F]/g;
     var rawv = src.value, hidn = (rawv.match(HID) || []).length;
     var t = rawv.replace(HID, '').trim(), n = nwords(t);
-    var SENS = /[\w.+-]+@[\w-]+\.[\w.-]+|\+?\d[\d\s().-]{8,}\d|\b(?:confidential|NDA|non-disclosure|privileged|internal use only|do not distribute|embargoed?)\b/i;
+    var SENS = /[\w.+-]+@[\w-]+\.[\w.-]+|(?:\+\d|(?<![\w.\/-])0\d)[\d ()-]{7,}\d|\(?\b\d{3}\)?[ -]\d{3}-\d{4}\b|\b(?:confidential|NDA|non-disclosure|privileged|internal use only|do not distribute|embargoed?)\b/i;
     sens = SENS.test(t) || SENS.test(stdText());
     var sv = stdText();
     M = marker(t + sv); MS = marker(t + sv + M);
